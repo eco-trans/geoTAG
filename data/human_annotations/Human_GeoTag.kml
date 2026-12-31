@@ -1,0 +1,2354 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="document">
+	<ex:extension>base64;CooBCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAA</ex:extension>
+	<name>Human_GeoTag</name>
+	<gx:CascadingStyle kml:id="__managed_style_0F6854B01743EEED5B10_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>0.75</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=fbc02d&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0F6854B01743EEED5B10_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>0.9</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=fbc02d&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0F6854B01743EEED5B10">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0F6854B01743EEED5B10_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0F6854B01743EEED5B10_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_01C84BC0C543EEC268E9">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_01C84BC0C543EEC268E9_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_01C84BC0C543EEC268E9_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_01C84BC0C543EEC268E9_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_01C84BC0C543EEC268E9_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_085E0D3D9C43EEC00B90_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>0.75</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=fbc02d&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_085E0D3D9C43EEC00B90">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_085E0D3D9C43EEC00B90_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_085E0D3D9C43EEC00B90_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0420C737E943DFF003FF_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>0.9</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=fbc02d&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0161A1F31643DFD26578_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0420C737E943DFF003FF">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0420C737E943DFF003FF_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0420C737E943DFF003FF_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0161A1F31643DFD26578_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0428C9C22243BA6413B0_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_000B6B2B4743BA64F363_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>0.75</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=fbc02d&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0420C737E943DFF003FF_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>0.75</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=fbc02d&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_085E0D3D9C43EEC00B90_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>0.9</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=fbc02d&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0428C9C22243BA6413B0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0428C9C22243BA6413B0_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0428C9C22243BA6413B0_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0428C9C22243BA6413B0_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_000B6B2B4743BA64F363_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>0.9</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=fbc02d&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0161A1F31643DFD26578">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0161A1F31643DFD26578_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0161A1F31643DFD26578_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_000B6B2B4743BA64F363">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_000B6B2B4743BA64F363_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_000B6B2B4743BA64F363_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0516AEBC4143B6A6A8A3">
+		<name>1186743868</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Car on tracks<br></div><div><br></div><div>Route is Blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.4008485003716</longitude>
+			<latitude>37.79746500030634</latitude>
+			<altitude>4.119292471291851</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.3616045291565</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4008485,37.797465,4.119365571833191</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="096C6B7F8043B6A89109">
+		<name>1201359567</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Car on tracks<br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4746484958452</longitude>
+			<latitude>37.74310610303576</latitude>
+			<altitude>108.513699993953</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.6207813964429</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4746730613554,37.7431216376603,108.5552779674705</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E18BBF10343B6A9EC16">
+		<name>1195229739</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Collision<br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4310203441441</longitude>
+			<latitude>37.76598787659847</latitude>
+			<altitude>38.84469125578529</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.5656137587213</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4310154131605,37.76601516225032,38.80621783144745</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="046E37680443B6AD73E7">
+		<name>SF_16622</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Unknown<br></div><div><br></div><div><br></div><div>Route Blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.4115647244621</longitude>
+			<latitude>37.79540396279342</latitude>
+			<altitude>55.70375500800801</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.328785048463</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.411574585904,37.79541954786934,55.70375838901768</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00E0EB345643B6B2D557">
+		<name>SF_16861</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Medical Emergency<br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4081002907203</longitude>
+			<latitude>37.78395888438417</latitude>
+			<altitude>10.42868865090835</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>259.7409956380216</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4080943905632,37.78400862399909,10.33649075936429</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EFD1F5C4043B6B40DD7">
+		<name>SF_15979</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>SF Fire Department (SFFD)<br></div><div><br></div><div><br></div><div>rerouting</div>]]></description>
+		<LookAt>
+			<longitude>-122.4079258000086</longitude>
+			<latitude>37.79407279986675</latitude>
+			<altitude>39.04474264572005</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.340698334534</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4079307307744,37.79407669632806,39.04466762267154</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FD20960F243B6B51D53">
+		<name>SF_16269</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>SF Police Department (SFPD)<br></div><div><br></div><div><br></div><div>delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.3976110018833</longitude>
+			<latitude>37.71887721295776</latitude>
+			<altitude>31.49197623914953</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.7144603018096</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.3976109999512,37.71888889694389,31.38923477221195</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EE917DF9543B6BCBD1C">
+		<name>SF_16637</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>SF Fire Department (SFFD)<br></div><div><br></div><div><br></div><div>reroute</div>]]></description>
+		<LookAt>
+			<longitude>-122.3977018414006</longitude>
+			<latitude>37.73354183250024</latitude>
+			<altitude>63.20669827179873</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>650.316109377236</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.397701841414,37.7335651612528,63.56481843495213</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A49DD386043B6C10AEC">
+		<name>SF_16578</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Signal Issue<br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4447463996601</longitude>
+			<latitude>37.72300020101105</latitude>
+			<altitude>56.8400944974945</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.7571534398303</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4447513283213,37.72302358894452,56.78797042485072</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05CECAE11543B6CE3744">
+		<name>1177229831</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Stalled streetcar<br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.3955830042507</longitude>
+			<latitude>37.79438993258744</latitude>
+			<altitude>-2.121972597635136e-09</altitude>
+			<heading>354.4263704459797</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>637.4256549591852</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0428C9C22243BA6413B0</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-122.3949513918932,37.79445779356292,0 -122.3931799957015,37.7930695047958,0 -122.3924128459583,37.79364970251672,0 -122.3943105318932,37.79519684219503,0 -122.3949513918932,37.79445779356292,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0D8E09620443B6D139DE">
+		<name>1195701989</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">mechanical problems</span></span></span><br></div><div><br></div><div><br></div><div>Switch back or short-turning, delays<br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4290742085979</longitude>
+			<latitude>37.76809770177239</latitude>
+			<altitude>7.247102280283357e-05</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>600.360027104451</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4289878867774,37.76751229489615,0.0002532503562857613</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B1490E9E143B6D5509F">
+		<name>1202468996</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Flooding<br></div><div><br></div><div><br></div><div>service paused</div>]]></description>
+		<LookAt>
+			<longitude>-122.4289900999038</longitude>
+			<latitude>37.76750540102093</latitude>
+			<altitude>0.0002480048400244073</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>681.5204965840636</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4289878867774,37.76751229489615,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EFE75D55D43B6D836D0">
+		<name>1202354837</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Flooding<br></div><div><br></div><div><br></div><div>closed stop</div>]]></description>
+		<LookAt>
+			<longitude>-122.4192533184682</longitude>
+			<latitude>37.77520475113829</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>64.66635505039538</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4192513608014,37.77521519594659,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04DEAF962843B6D92C69">
+		<name>1202384318</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Flooding<br></div><div><br></div><div>Service paused</div>]]></description>
+		<LookAt>
+			<longitude>-122.4289900998369</longitude>
+			<latitude>37.76750540012895</latitude>
+			<altitude>0.0002480062546728057</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>681.2748311897269</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4289878867774,37.76751229489615,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D479794F643B6E6C9E4">
+		<name>SF_16995</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Unknown<br></div><div><br></div><div><br></div><div>switch back or short turning</div>]]></description>
+		<LookAt>
+			<longitude>-122.4943869999951</longitude>
+			<latitude>37.74222060000189</latitude>
+			<altitude>0.0001208873642388753</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>694.5652525014109</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.494381745635,37.74219151497868,0.0001832790172029419</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07F8A1D58143B6F8B81B">
+		<name>SF_15977</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Unknown<br></div><div><br></div><div><br></div><div>switch back or short turning</div>]]></description>
+		<LookAt>
+			<longitude>-122.4099971000001</longitude>
+			<latitude>37.79465310000079</latitude>
+			<altitude>0.0001879303811369581</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>701.6595754917447</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4100024117895,37.79466988977077,0.0002712475132105041</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B52649A5743B6FB1D81">
+		<name>SF_16679</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>An Event<br></div><div><br></div><div><br></div><div>reroute</div>]]></description>
+		<LookAt>
+			<longitude>-122.3965414078104</longitude>
+			<latitude>37.75232640313297</latitude>
+			<altitude>8.128569697340993e-06</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>681.7760327876459</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.3965414078119,37.75231416763645,5.846317436164483e-05</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EC06134DD43B6FF0451">
+		<name>SF_16846</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>An Event<br></div><div><br></div><div><br></div><div>rerouting</div>]]></description>
+		<LookAt>
+			<longitude>-122.5078649090431</longitude>
+			<latitude>37.77907583493381</latitude>
+			<altitude>1.414648398423424e-09</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1025.110489422253</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0428C9C22243BA6413B0</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-122.5095796365346,37.7803820236064,0 -122.5095640709142,37.7783951272102,0 -122.5052424473365,37.77854228659207,0 -122.5052734066791,37.78057211613311,0 -122.5095796365346,37.7803820236064,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="01B14AEF9A43B7646D9E">
+		<name>SF_16996</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Unknown<br></div><div><br></div><div><br></div><div>One of many entrances to a station is blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.4192631231648</longitude>
+			<latitude>37.77521807263261</latitude>
+			<altitude>0.0003609461242093381</altitude>
+			<heading>8.537736462515939e-07</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>204.1153743883178</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4192523094695,37.77521685158018,0.0003209483553923143</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03C8F76E5843B77331C7">
+		<name>SF_15779</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Unknown<br></div><div><br></div><div>Reroute or Stop closed</div>]]></description>
+		<LookAt>
+			<longitude>-122.4364743999992</longitude>
+			<latitude>37.72380859999767</latitude>
+			<altitude>2.4459270808741e-06</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>700.3726943860332</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4364532121131,37.72377089229831,6.31781974735901e-06</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02648657B943B77B90C0">
+		<name>SF_16965</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Unknown<br></div><div><br></div><div><br></div><div>Reroute or Stop closed</div>]]></description>
+		<LookAt>
+			<longitude>-122.417430128571</longitude>
+			<latitude>37.78135545624136</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1622.74210517141</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0428C9C22243BA6413B0</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-122.4204025962455,37.78358816005144,0 -122.4202551644738,37.78278243236492,0 -122.415624625082,37.78038468981605,0 -122.4147034422914,37.78048174617044,0 -122.4153297334648,37.78412209494969,0 -122.4204025962455,37.78358816005144,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="052B44816B43DFD1CD44">
+		<name>1177215008</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Collision&nbsp;<br><br><br>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4705848038174</longitude>
+			<latitude>37.76195792160002</latitude>
+			<altitude>81.88558433486767</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>111.8260993334479</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0428C9C22243BA6413B0</styleUrl>
+		<Point>
+			<coordinates>-122.4705704205777,37.76194922623856,81.8989115238173</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C53C5FBF643DFD79B56">
+		<name>SF_16830</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Stalled Vehicle<br></div><div><br></div><div>delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4192272541401</longitude>
+			<latitude>37.77521232284994</latitude>
+			<altitude>16.22947801771072</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>68.98238224411216</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0428C9C22243BA6413B0</styleUrl>
+		<Point>
+			<coordinates>-122.4192888692672,37.77518606949666,21.60872118597457</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A218D2CBE43DFD971AC">
+		<name>SF_15936</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Collision<br></div><div><br></div><div>rerouting<br></div>]]></description>
+		<LookAt>
+			<longitude>-122.425896903389</longitude>
+			<latitude>37.79181704735459</latitude>
+			<altitude>91.31898787448442</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>124.5798862787524</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4259919112048,37.79177839264907,91.63451951286621</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="060B91C06E43DFDB85E6">
+		<name>1181632829</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Vehicle on tracks<br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.456782395612</longitude>
+			<latitude>37.76494370373305</latitude>
+			<altitude>98.89268513299903</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.3455242264463</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4567922234357,37.76494758843328,98.86061508634369</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0ACD059C1643DFDE19CF">
+		<name>SF_16981</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Collison&nbsp;<br></div><div><br></div><div><br></div><div>Blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.4785253856484</longitude>
+			<latitude>37.77269615913949</latitude>
+			<altitude>75.6963779889017</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1100.135878859146</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4788339372502,37.77286095124882,73.92675551199616</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A09576F1143DFDF75D6">
+		<name>SF_15794</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Vehicle on Track<br></div><div><br></div><div><br></div><div>Blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.4329896140894</longitude>
+			<latitude>37.76262620302978</latitude>
+			<altitude>38.11747263970535</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>648.7835137971706</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4329797831232,37.76263396081313,38.11754762738765</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0012D07CA443DFE101F4">
+		<name>1173858749</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Obstruction on track<br></div><div><br></div><div><br></div><div>delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4527861401657</longitude>
+			<latitude>37.76545319155359</latitude>
+			<altitude>94.63822777177363</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.403421869647</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4527763121054,37.76546096118135,94.64698295149117</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0614D33C9B43DFE31DBF">
+		<name>1203027877</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Collision<br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4014176261477</longitude>
+			<latitude>37.78928528767803</latitude>
+			<altitude>9.274131619252422</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.0273371911899</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4014176262061,37.78930475899606,9.32137179937564</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03249416BB43DFE4FB0B">
+		<name>SF_16572</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Collision<br></div><div><br></div><div><br></div><div>Switchback, shortturning</div>]]></description>
+		<LookAt>
+			<longitude>-122.4851581595109</longitude>
+			<latitude>37.73704814743451</latitude>
+			<altitude>39.58204651798836</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>184.8429425597169</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.484949037762,37.73712756663415,68.23479956204218</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0215471D0F43DFE6ECD8">
+		<name>SF_16621</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>vehicle on track<br></div><div><br></div><div><br></div><div>blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.4195579000352</longitude>
+			<latitude>37.80201790001599</latitude>
+			<altitude>85.065637104969</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.2200821074657</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4196367486018,37.80200232474667,85.37471510038139</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0945C8FEF043DFE8658E">
+		<name>SF_16615</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Vehicle on tracks<br></div><div><br></div><div><br></div><div>blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.4226378957929</longitude>
+			<latitude>37.77246584047371</latitude>
+			<altitude>16.79145777457983</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.6029760488891</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4226378958233,37.7724853302395,16.791524229103</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0006E1005F43DFEAC5B6">
+		<name>SF_16033</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Police activity<br></div><div><br></div><div><br></div><div>delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4175616930923</longitude>
+			<latitude>37.80768825363578</latitude>
+			<altitude>16.3306895013806</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>634.698115824649</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4172921648783,37.8070765096168,3.80562624063022</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D8B11700E43DFEBD3D9">
+		<name>SF_16103</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Police activity<br></div><div><br></div><div><br></div><div>rerouting</div>]]></description>
+		<LookAt>
+			<longitude>-122.4142735118984</longitude>
+			<latitude>37.78375058762514</latitude>
+			<altitude>20.13753085708194</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.0874598839291</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4142784283095,37.78374660501158,20.15202859119026</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0669B482AF43DFED1C58">
+		<name>SF_16004</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Fire department activity<br></div><div><br></div><div><br></div><div>blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.4280494999544</longitude>
+			<latitude>37.80187509993307</latitude>
+			<altitude>18.33692467031917</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.337407115425</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4280494999714,37.80187120375588,18.33677131253025</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CA49F7A1D43DFEF4FD1">
+		<name>SF_16052</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>medical issue<br></div><div><br></div><div><br></div><div>delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.3914884031305</longitude>
+			<latitude>37.73238390590932</latitude>
+			<altitude>27.08808521048159</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.3096916578361</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.3915522339105,37.73240720539569,27.25621688561701</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00B18C2F7443DFF083CE">
+		<name>SF_17044</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Fire Department Activity<br></div><div><br></div><div><br></div><div>blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.4240784917487</longitude>
+			<latitude>37.76480139178405</latitude>
+			<altitude>18.93187880056416</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.5310791356752</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.4241277928283,37.76483257110752,18.95503115693791</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01F4383A4443DFF1E3F9">
+		<name>1175671545</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Fire Department activity<br></div><div><br></div><div><br></div><div>blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.4336099961375</longitude>
+			<latitude>37.72646000627535</latitude>
+			<altitude>52.04361789429998</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>652.0258281716089</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.43361,37.72646,52.04361318210617</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09C7F9FA8143DFF38034">
+		<name>SF_17108</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Fire department activity<br></div><div><br></div><div><br></div><div>rerouting</div>]]></description>
+		<LookAt>
+			<longitude>-122.3956683058514</longitude>
+			<latitude>37.79380389008173</latitude>
+			<altitude>2.883002763281306</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.3790804390737</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.3956535124671,37.79382337328482,2.883145400864671</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0891ADC35B43DFF4E4E6">
+		<name>1187916240</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>emergency vehicle</div><div><br></div><div><br></div><div>blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.4567299423925</longitude>
+			<latitude>37.76495093145139</latitude>
+			<altitude>98.77194241514425</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>46.14894126283616</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4567833725621,37.76494402978508,98.77194313944423</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0BEB7F198843DFF5FB58">
+		<name>SF_15744</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Police Department Activity<br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4058724148814</longitude>
+			<latitude>37.78575529397486</latitude>
+			<altitude>12.1552497016438</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.324334949386</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4058576246755,37.7857513977061,12.1552502250637</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0880DD9D5043DFF82490">
+		<name>1188390082</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Medical Emergency<br></div><div><br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.3909388016161</longitude>
+			<latitude>37.73399210574345</latitude>
+			<altitude>23.04203226407643</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.3460341336323</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.3909977153462,37.73404257660289,23.11544171935802</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D5E893D8943DFF9BA14">
+		<name>1191799981</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Passenger fell on track<br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.3898050084433</longitude>
+			<latitude>37.73720730479506</latitude>
+			<altitude>13.14232349762393</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.137667515388</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.3898884676128,37.73720342227125,13.27381877405084</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0634FE01E243DFFAAF90">
+		<name>SF_15750</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Medical Emergency<br></div><div><br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.393285198615</longitude>
+			<latitude>37.77583558499441</latitude>
+			<altitude>2.88316818094783</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.7177978761174</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.3933493033252,37.77581219896808,3.056642824643472</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F8FC6333E43DFFBC084">
+		<name>SF_16102</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Fire Department Activity<br></div><div><br></div><div><br></div><div>rerouting</div>]]></description>
+		<LookAt>
+			<longitude>-122.4087400358332</longitude>
+			<latitude>37.78096507882826</latitude>
+			<altitude>12.31137573397295</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.179706729381</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4087400359061,37.78100013075968,12.44440921277475</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02C579673C43DFFCB19B">
+		<name>1177956489</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Vehicle on track</div><div><br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4269308995827</longitude>
+			<latitude>37.74609650037929</latitude>
+			<altitude>38.11757736329698</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.5186608936638</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.426916158034,37.74612369890643,38.11751578789615</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="077AB372F943DFFE2D9E">
+		<name>SF_17083</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Overhead Issue<br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4080914040383</longitude>
+			<latitude>37.78399869177481</latitude>
+			<altitude>10.30090615739861</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.401516355254</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4080943905632,37.78400862399909,10.30091254878007</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07EA6E9E2D43E0008306">
+		<name>1208434581</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Signal Issue<br></div><div><br></div><div><br></div><div>Delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.3874739071327</longitude>
+			<latitude>37.74916181223193</latitude>
+			<altitude>3.800198006967077</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.3236909278495</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.3874542573279,37.74904139902013,3.810368342941808</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0DC92C899A43E0037E58">
+		<name>1187693617</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Disabled Train</div><div><br></div><div><br></div><div><br></div><div><br></div><div>delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4241790727162</longitude>
+			<latitude>37.74225340500352</latitude>
+			<altitude>38.48388652285408</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.8337371793605</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4242675566521,37.74225728610079,38.53795580211952</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04CAFE5A8C43E005B3E6">
+		<name>SF_15801</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Tree on overhead<br></div><div><br></div><div><br></div><div><br></div><div>delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4101599028573</longitude>
+			<latitude>37.80033178840969</latitude>
+			<altitude>24.51823190963127</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>650.9411628767702</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4102141205599,37.80034736664241,24.42815211171894</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08106EDED643E0072E30">
+		<name>SF_16801</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Flooding<br></div><div><br></div><div><br></div><div><br></div><div>Stop Closed</div>]]></description>
+		<LookAt>
+			<longitude>-122.4196179816877</longitude>
+			<latitude>37.77512524731744</latitude>
+			<altitude>16.47275155060547</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>221.237162346406</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0161A1F31643DFD26578</styleUrl>
+		<Point>
+			<coordinates>-122.4193179174466,37.77512657192957,16.21575675298603</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="000841E74B43E009ECD6">
+		<name>1172256328</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">tree on the overhead wire</span></span></span><br></div><div><br></div><div><br></div><div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">delay</span></span></span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4101551345156</longitude>
+			<latitude>37.80034304939895</latitude>
+			<altitude>24.43746819245321</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>73.75121387318359</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4102092739574,37.80033422909398,24.4669007092193</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0724E0B96B43E010169C">
+		<name>1173860974</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Turntable Issue<br></div><div><br></div><div><br></div><div>delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4073368963631</longitude>
+			<latitude>37.78460249192272</latitude>
+			<altitude>11.01264624383053</altitude>
+			<heading>1.213832525096326e-15</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.2967999613466</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4073911196794,37.78461807499572,11.07340277827257</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01BA4AAC1E43E0118BC8">
+		<name>SF_15749</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>demonstration march<br></div><div><br></div><div><br></div><div>rerouting, skipped stop</div>]]></description>
+		<LookAt>
+			<longitude>-122.40632849995</longitude>
+			<latitude>37.79426899992902</latitude>
+			<altitude>25.44545139147843</altitude>
+			<heading>2.694252392436792e-25</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>650.8645377332869</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4063284999505,37.79428457358915,25.44553053398307</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FF93DCE9043E01447DB">
+		<name>SF_16582</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Public event<br></div><div><br></div><div><br></div><div>rerouting, skipped stop</div>]]></description>
+		<LookAt>
+			<longitude>-122.4255409185298</longitude>
+			<latitude>37.77274200187134</latitude>
+			<altitude>39.89163745217819</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.5794739631383</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4255606221115,37.77275758931648,39.82650332929202</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="011A58604F43E0190C14">
+		<name>SF_15853</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>unknown</div><div><br></div><div><br></div><div>Stop Temp Closed<br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4934692938257</longitude>
+			<latitude>37.78163049979256</latitude>
+			<altitude>63.43056206758627</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>653.6234600954776</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4934742462204,37.78164613656839,63.43056019883574</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AC0937BEC43E01A81DC">
+		<name>SF_17040</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>unknown<br></div><div><br></div><div><br></div><div>stop closed, rerouting</div>]]></description>
+		<LookAt>
+			<longitude>-122.434587318772</longitude>
+			<latitude>37.79248269638397</latitude>
+			<altitude>72.70274597063077</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.2358892302291</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4345823888762,37.7924671134412,72.70267594270575</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03D2D1799043E01BFBE9">
+		<name>SF_16203</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>unknown<br></div><div><br></div><div><br></div><div><br></div><div>stop closed</div>]]></description>
+		<LookAt>
+			<longitude>-122.4184625049357</longitude>
+			<latitude>37.75225081208643</latitude>
+			<altitude>22.01546919181678</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.6493776028075</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4184871556504,37.75226640426141,22.04566326757238</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0BB7E7A56743E01DF374">
+		<name>SF_15932</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Unknown<br></div><div><br></div><div><br></div><div><br></div><div>Stop temporarily closed</div>]]></description>
+		<LookAt>
+			<longitude>-122.4009733174378</longitude>
+			<latitude>37.73527931699203</latitude>
+			<altitude>39.54204159812368</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.3131219425414</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4009782110158,37.73526376484565,39.45384495045172</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0104DA0F1C43E0205DFE">
+		<name>SF_16290</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>unknown<br></div><div><br></div><div><br></div><div>stop closed</div>]]></description>
+		<LookAt>
+			<longitude>-122.4026780988042</longitude>
+			<latitude>37.71237841640705</latitude>
+			<altitude>16.06820624993034</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>652.1194193178235</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4026633054277,37.71237451526755,16.0870661485713</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07DF4B035C43E021BD70">
+		<name>SF_16683</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>unknown<br></div><div><br></div><div><br></div><div>closed stop</div>]]></description>
+		<LookAt>
+			<longitude>-122.4131828982943</longitude>
+			<latitude>37.77746188916311</latitude>
+			<altitude>13.39151393183668</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.4349384535308</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.413187828603,37.77747358014453,13.39151122702895</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04A877839043E02331A1">
+		<name>SF_15780</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Unknown<br></div><div><br></div><div><br></div><div>stop closed, re<b><i></i></b>routing</div>]]></description>
+		<LookAt>
+			<longitude>-122.4354578963397</longitude>
+			<latitude>37.72386000897417</latitude>
+			<altitude>51.37656330840013</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>652.1255845592532</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4354578963826,37.7238912177455,51.37670913601562</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01F84F4FFB43E0240B88">
+		<name>SF_15758</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Unknown<br></div><div><br></div><div><br></div><div>stop closed</div>]]></description>
+		<LookAt>
+			<longitude>-122.4075700083087</longitude>
+			<latitude>37.7673599871099</latitude>
+			<altitude>17.00512719385776</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.4589090425144</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4076788666972,37.76709009283308,12.60065897732608</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E0DDCCA3B43E0251C3C">
+		<name>SF_16297</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Unknown<br></div><div><b></b><br></div><div><br></div><div><br></div><div>stop closed</div>]]></description>
+		<LookAt>
+			<longitude>-122.4113520923171</longitude>
+			<latitude>37.78602166145522</latitude>
+			<altitude>23.16863449379299</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>651.2191086482926</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4113422339942,37.78602555716027,23.19474521665416</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F2FDC795843E025EE51">
+		<name>SF_16206</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Unknown<br></div><div><br></div><div><br></div><div><br></div><div>stop closed</div>]]></description>
+		<LookAt>
+			<longitude>-122.4025284013025</longitude>
+			<latitude>37.71210871119194</latitude>
+			<altitude>15.11962833724602</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>652.2500019126164</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.402518536576,37.71209310349946,15.1092955982205</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="088A7C520943E0296317">
+		<name>SF_16416</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>unknown<br></div><div><br></div><div><br></div><div>stop closed</div>]]></description>
+		<LookAt>
+			<longitude>-122.4079389016623</longitude>
+			<latitude>37.79406049294501</latitude>
+			<altitude>39.0653816160894</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>147.021851812442</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4079400147694,37.79407016842661,39.05082754643791</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D4F5CD37243E02A8D10">
+		<name>SF_15519</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>unknown<br></div><div><br></div><div><br></div><div>stop closed</div>]]></description>
+		<LookAt>
+			<longitude>-122.4016181948565</longitude>
+			<latitude>37.7821968150442</latitude>
+			<altitude>12.15524086999384</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>559.8918576286087</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0420C737E943DFF003FF</styleUrl>
+		<Point>
+			<coordinates>-122.4011846970861,37.78204077248508,5.047806892575306</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C0FB3207843EEB58DC6">
+		<name>SF_15876</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>-122.4080661094438</longitude>
+			<latitude>37.78644019411379</latitude>
+			<altitude>16.48228955289258</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99993452404715</gx:fovy>
+			<range>651.3696239785349</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085E0D3D9C43EEC00B90</styleUrl>
+		<Point>
+			<coordinates>-122.4080759705063,37.78644798715759,16.48229096188239</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0168931EFE43EEC17F2C">
+		<name>1202038063</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><b style="mso-bidi-font-weight:normal"><span style="line-height: 115%;"><span class="font" style="font-family:&quot;Times New Roman&quot;, serif"><span class="size" style="font-size:10pt">Transit Operations, Staffing &amp; Demand</span></span></span></b><br></div><div><br></div><div><br></div><div><b style="mso-bidi-font-weight:normal"><span style="line-height: 115%;"><span class="font" style="font-family:&quot;Times New Roman&quot;, serif"><span class="size" style="font-size:10pt">higher wait times</span></span></span></b><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4079887411519</longitude>
+			<latitude>37.76971407850606</latitude>
+			<altitude>0.0003824600970525616</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>14928.36410014208</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0428C9C22243BA6413B0</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4046349416251,37.71001215170608,0 -122.394283226511,37.72586906678546,0 -122.3916853108483,37.73241473224802,0 -122.3874176727547,37.7494122219296,0 -122.3888411982213,37.76508985896278,0 -122.3936364039832,37.77656717522265,0 -122.401832925365,37.78292664880081,0 -122.4078757174821,37.79445224988856,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="05ADF55C9843EEC50277">
+		<name>SF_16735</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">Transit Operations, Staffing &amp; Demand line</span></span></span><br></div><div><br></div><div><br></div><div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">delays</span></span></span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.3992758911353</longitude>
+			<latitude>37.7956084618414</latitude>
+			<altitude>-7.073241992117119e-10</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>12894.67659204756</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4173385399338,37.80717808754157,0 -122.3937116416342,37.79560833099842,0 -122.3967379016918,37.79314001218958,0 -122.4165507236789,37.77740190644475,0 -122.4315781618425,37.76559383425185,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0C24DDEBD243EEC9A6F0">
+		<name>SF_16687</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div style="color: #202020;background-color: #ffffff;font-family: Consolas, 'Courier New', monospace;font-weight: normal;font-size: 14px;line-height: 19px;white-space: pre;"><div><span style="color: #202020;">Transit Operations, Staffing </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Demand line</span><br></div><div><br></div><div><span style="color: #202020;">extended wait times</span><br></div></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4035759074183</longitude>
+			<latitude>37.74840053652449</latitude>
+			<altitude>0.0001441045737538005</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>6611.706015031663</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4136306639127,37.75089193037474,0 -122.4095280828087,37.74313989117604,0 -122.4093779565299,37.74211152110446,0 -122.4112285646316,37.74139944227787,0 -122.4149291240767,37.73467479604877,0 -122.4151790520583,37.7332902897699,0 -122.4166294430193,37.7329340808881,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="079C52327443EECD326B">
+		<name>SF_14340</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div style="color: #202020;background-color: #ffffff;font-family: Consolas, 'Courier New', monospace;font-weight: normal;font-size: 14px;line-height: 19px;white-space: pre;"><div><span style="color: #202020;">Transit Operations, Staffing </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Demand line</span><br></div><div><br></div><div><br></div><div><br></div><div><span style="color: #202020;">longer wait times</span><br></div></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4267531440641</longitude>
+			<latitude>37.74189355403892</latitude>
+			<altitude>-2.121972597635136e-09</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>7114.317029137478</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4198098035484,37.74814958407487,0 -122.4223399194673,37.7424892989341,0 -122.4303049360444,37.73555216658138,0 -122.4338028480463,37.73448798947607,0 -122.4465035459014,37.73401816062827,0 -122.4454811228118,37.7346567724457,0 -122.4456430526518,37.73678479180319,0 -122.4460203204053,37.73895531775593,0 -122.4491965236385,37.74112533118928,0 -122.4514583884276,37.7445297745008,0 -122.4523202637111,37.74614694185417,0 -122.4590504476662,37.7480607857722,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0DD38A82F843EEDA731E">
+		<name>SF_14398</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div style="color: #202020;background-color: #ffffff;font-family: Consolas, 'Courier New', monospace;font-weight: normal;font-size: 14px;line-height: 19px;white-space: pre;"><div><span style="color: #202020;">Transit Operations, Staffing </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Demand line</span><br></div><div><br></div><div><br></div><div><span style="color: #202020;">stop skipped</span><br></div></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4478845106999</longitude>
+			<latitude>37.75960218452268</latitude>
+			<altitude>0</altitude>
+			<heading>1.207418269725733e-06</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>7523.51949761589</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4466361898287,37.77027297625385,0 -122.4482735828338,37.76988461511073,0 -122.4507296752231,37.76956091083826,0 -122.4503200288734,37.76690750113305,0 -122.446704862394,37.76190934288906,0 -122.4396203836451,37.76225309124144,0 -122.4401486552892,37.76181095518078,0 -122.4428519439749,37.76166366386897,0 -122.4444366394099,37.76048460446331,0 -122.4460212751802,37.75901075461546,0 -122.4440949219418,37.75756144121821,0 -122.4433181999811,37.75648058719904,0 -122.4428521902316,37.7553997300361,0 -122.4430386531162,37.75395040743604,0 -122.4435979350695,37.75225542598852,0 -122.4439086437211,37.75097802305167,0 -122.4458037915773,37.75053586073132,0 -122.4591643696399,37.74793920778968,0 -122.4522865246412,37.74574682351322,0 -122.4499015134552,37.74131721062733,0 -122.445908398929,37.73886106326771,0 -122.4453934089098,37.73479557456989,0 -122.4485958161482,37.73418239221714,0 -122.4335610298263,37.73450130684989,0 -122.4301221777406,37.73535388978436,0 -122.4257529343532,37.7418779778437,0 -122.4219515496796,37.74269376142023,0 -122.419877775313,37.74816619455056,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0CD026F43143EEDC2F16">
+		<name>SF_16151</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div style="color: #202020;background-color: #ffffff;font-family: Consolas, 'Courier New', monospace;font-weight: normal;font-size: 14px;line-height: 19px;white-space: pre;"><div><span style="color: #202020;">only one bus, Transit Operations, Staffing </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Demand line</span><br></div><div><br></div><div><br></div><div><br></div><div><span style="color: #202020;">longer wait times</span><br></div></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4060987838986</longitude>
+			<latitude>37.7460663388449</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>10221.47219154387</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4160355319489,37.75254622489258,0 -122.4137304453414,37.75090017626199,0 -122.4094743329687,37.74299972812534,0 -122.4093798432396,37.74210306366724,0 -122.4098050580398,37.74184153679769,0 -122.4113169241586,37.74156131709169,0 -122.41499043998,37.73499830365603,0 -122.4150675989904,37.73340841217983,0 -122.4167685159423,37.73267445097211,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="074444752543EEDF4B59">
+		<name>SF_16254</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div style="color: #202020;background-color: #ffffff;font-family: Consolas, 'Courier New', monospace;font-weight: normal;font-size: 14px;line-height: 19px;white-space: pre;"><div><span style="color: #202020;">only one bus, Transit Operations, Staffing </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Demand line</span><br></div><div><br></div><div><br></div><div><br></div><div><span style="color: #202020;">extended wait times</span><br></div></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4102627874539</longitude>
+			<latitude>37.80742171739583</latitude>
+			<altitude>-1.414648398423424e-09</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>3764.114539733387</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-122.4084104335821,37.79886486760345,0 -122.4027960132836,37.80282783531963,0 -122.4093792486724,37.80915556701241,0 -122.4164475105458,37.80829974576196,0 -122.4084104335821,37.79886486760345,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0AEAA8E10343EEE3210B">
+		<name>SF_17043</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>only one bus,&nbsp;<span style="color: #202020;">Transit Operations, Staffing </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Demand line</span><br></div><div><br></div><div><br></div><div><span style="color: #202020;">longer wait times</span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.433307885445</longitude>
+			<latitude>37.76057471490522</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>6410.015400821617</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4377282016527,37.75441677871908,0 -122.4377859475021,37.75587667093259,0 -122.4379047977957,37.75598413610786,0 -122.4378848880856,37.75744909266759,0 -122.4378450411254,37.75756985972191,0 -122.438042828118,37.75911083965809,0 -122.4381818693739,37.76070408462349,0 -122.4382514002885,37.76163806665433,0 -122.4352965786425,37.76230025893902,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="051405CDC443EEE4C4D8">
+		<name>SF_16277</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div style="color: #202020;background-color: #ffffff;font-family: Consolas, 'Courier New', monospace;font-weight: normal;font-size: 14px;line-height: 19px;white-space: pre;"><div><span style="color: #202020;">only one bus, Transit Operations, Staffing </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Demand line</span><br></div><div><br></div><div><br></div><div>longer wait times</div><div><br></div></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.372323473247</longitude>
+			<latitude>37.74426877443288</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>22874.13749742605</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4167867440652,37.73285306152926,0 -122.4152390073778,37.73329822318674,0 -122.4149174280107,37.73476074917554,0 -122.4114029357501,37.74162955078514,0 -122.4106494881251,37.74156276232005,0 -122.4097903595755,37.74183956211724,0 -122.4093660981453,37.74203247755387,0 -122.4095039982738,37.74298025691334,0 -122.4137343917138,37.75084419963858,0 -122.4161613237037,37.75257076802716,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="014BA1C6D343EEE89EB0">
+		<name>SF_15827</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div style="color: #202020;background-color: #ffffff;font-family: Consolas, 'Courier New', monospace;font-weight: normal;font-size: 14px;line-height: 19px;white-space: pre;"><div>only one bus, <span style="color: #202020;">Transit Operations, Staffing </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Demand line</span><br></div><div><br></div><div><br></div><div><br></div><div><span style="color: #202020;">longer wait times</span><br></div></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4021385545369</longitude>
+			<latitude>37.76378539407654</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>15738.32318858112</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4162064458052,37.7525547627705,0 -122.4138827422397,37.75093554631965,0 -122.4095508939139,37.74311959210858,0 -122.4093934081691,37.7421542703589,0 -122.411204809685,37.74153151219352,0 -122.4147880013316,37.7348986179563,0 -122.4152210836114,37.73337266928917,0 -122.4167173018897,37.73287432858961,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0BA70C16A343EEED1039">
+		<name>SF_16038</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Construction,&nbsp;<span style="color: #202020;">Infrastructure Work </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Closures point</span><br></div><div><br></div><div><br></div><div><br></div><div>rerouting</div>]]></description>
+		<LookAt>
+			<longitude>-122.4128538009923</longitude>
+			<latitude>37.79344279725666</latitude>
+			<altitude>-1.414648398423424e-09</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>736.3021244810819</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_000B6B2B4743BA64F363</styleUrl>
+		<Point>
+			<coordinates>-122.412859372862,37.79346481907134,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C67F4816743EEEF0786">
+		<name>SF_15918</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>work on overhead wire,&nbsp;<span style="color: #202020;">Infrastructure Work </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Closures point</span><br></div><div><br></div><div><br></div><div><span style="color: #202020;">rerouting</span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4370245124519</longitude>
+			<latitude>37.79686680775097</latitude>
+			<altitude>1.36853086063482e-05</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>234.2360801174509</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F6854B01743EEED5B10</styleUrl>
+		<Point>
+			<coordinates>-122.4371610562756,37.7968906287191,0.0001273820150360372</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="051DF49B2743EEF1173C">
+		<name>SF_16039</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>construction,&nbsp;<span style="color: #202020;">Infrastructure Work </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Closures point</span><br></div><div><br></div><div><br></div><div><span style="color: #202020;">rerouting</span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4126699989896</longitude>
+			<latitude>37.7934200004636</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>735.3879901504984</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<Point>
+			<coordinates>-122.4128258420064,37.79343319456921,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="042AE585F243EEF5ACD3">
+		<name>1173889209</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Tunable inspection,&nbsp;<span style="color: #202020;">Infrastructure Work </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Closures point</span><br></div><div><br></div><div><br></div><div>switch back</div>]]></description>
+		<LookAt>
+			<longitude>-122.4079389349521</longitude>
+			<latitude>37.78483879382857</latitude>
+			<altitude>25.52193463441027</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>306.8476607778641</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<Point>
+			<coordinates>-122.4077125121065,37.78476522690272,4.302511638965001e-05</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06D538C98A43EF379F90">
+		<name>SF_17037</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Cabe inspection,&nbsp;<span style="color: #202020;">Infrastructure Work </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Closures point</span><br></div><div><br></div><div><br></div><div><span style="color: #202020;">no service</span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4117643489468</longitude>
+			<latitude>37.7910758956013</latitude>
+			<altitude>-1.414648398423424e-09</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>4896.102912125054</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4219938820349,37.79054823930797,0 -122.4093181358928,37.79207170710772,0 -122.4043514669694,37.79274516519689,0 -122.3960113722943,37.79374025795671,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="081FD90A9043EF39796F">
+		<name>SF_13568</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>construction,&nbsp;<span style="color: #202020;">Infrastructure Work </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Closures point</span><br></div><div><br></div><div><br></div><div><span style="color: #202020;">rerouting</span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.3965798044153</longitude>
+			<latitude>37.77559462114147</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>13414.41197463811</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.3917055717571,37.78995900148215,0 -122.4048037500818,37.77888448366027,0 -122.4140416123735,37.77222290064684,0 -122.4153598340693,37.76540150071845,0 -122.4138339650686,37.7487087786748,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="015264DB7643EF40E460">
+		<name>SF_13461</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">repaving, </span></span></span><span style="color: #202020;">Infrastructure Work </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Closures point,</span><br></div><div><br></div><div><br></div><div><span style="color: #202020;">Unknown</span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4701890978847</longitude>
+			<latitude>37.71780106883593</latitude>
+			<altitude>8.045105441834011e-06</altitude>
+			<heading>342.9039166349939</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>4440.590379232282</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4772729656232,37.76550534633196,0 -122.4763075530172,37.7539441880098,0 -122.4755801902159,37.74319468957491,0 -122.4750025947757,37.73375327665467,0 -122.4748206221838,37.73131661797005,0 -122.4746428757496,37.72886416219536,0 -122.4751275256012,37.72046058488626,0 -122.4750949281736,37.72010560691963,0 -122.4726683680417,37.7174439868996,0 -122.4724317055514,37.71689733135308,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="030D28D56E43EF4449A0">
+		<name>SF_15768</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>cleaning,&nbsp;<span style="color: #202020;">Infrastructure Work </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Closures point</span><br></div><div><br></div><div>extended wait times</div>]]></description>
+		<LookAt>
+			<longitude>-122.369912221733</longitude>
+			<latitude>37.82758377227429</latitude>
+			<altitude>0</altitude>
+			<heading>359.9858176199965</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>4454.657639530133</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-122.3797633883854,37.82638223759069,0 -122.3731807864807,37.81599063727226,0 -122.3703133882896,37.81596460824016,0 -122.3657597031142,37.81743118376102,0 -122.3617459579396,37.82046979819261,0 -122.3647840214025,37.82771790667462,0 -122.3727144564369,37.83309947172198,0 -122.3777746264299,37.83069988027826,0 -122.3797633883854,37.82638223759069,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0E22EDF32B43EF471DA0">
+		<name>SF_13567</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">construction, </span></span></span><span style="color: #202020;">Infrastructure Work </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Closures point</span><br></div><div><br></div><div><br></div><div><span style="color: #202020;">rerouting</span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.3675361409624</longitude>
+			<latitude>37.77362907764488</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>33021.79101655979</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4227321768042,37.7954655869177,0 -122.4213783332788,37.79523657604011,0 -122.4115156865678,37.79699510964715,0 -122.4084215198244,37.79783580233206,0 -122.4018461913278,37.7976067670223,0 -122.3918875697011,37.7899657045585,0 -122.414218901248,37.77178028414202,0 -122.4152827412216,37.76571452581385,0 -122.4141033260261,37.74855969237133,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="012053EBF843EF50F659">
+		<name>SF_15062</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Pacific Gas and Electric (PG&amp;E) inspection,&nbsp;<span style="color: #202020;">Infrastructure Work </span><span style="color: #000000;">&amp;</span><span style="color: #202020;"> Closures point</span><br></div><div><br></div><div><br></div><div><span style="color: #202020;">stop moved</span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.485595192432</longitude>
+			<latitude>37.76133380056073</latitude>
+			<altitude>1.463170838489347e-05</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>722.0637900325086</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<Point>
+			<coordinates>-122.4856006562268,37.76132948106125,2.549620808478537e-05</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02DE3C66F443EF5480B8">
+		<name>SF_13627</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>public event<br></div><div><br></div><div><br></div><div><br></div><div><br></div><div>rerouting</div>]]></description>
+		<LookAt>
+			<longitude>-122.4222744001556</longitude>
+			<latitude>37.71132670019209</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>717.3711048857176</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F6854B01743EEED5B10</styleUrl>
+		<Point>
+			<coordinates>-122.4222743999965,37.71133314235134,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03E94772D543EF557673">
+		<name>SF_15085</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>public event, protest<br></div><div><br></div><div><br></div><div><br></div><div>blocked</div>]]></description>
+		<LookAt>
+			<longitude>-122.435038799995</longitude>
+			<latitude>37.76090469998083</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>685.7781148909434</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F6854B01743EEED5B10</styleUrl>
+		<Point>
+			<coordinates>-122.435028410641,37.76090675336454,-7.073241992117119e-10</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="049EEC946343EF570FC8">
+		<name>SF_13578</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">demonstration march, public event</span></span></span><br></div><div><br></div><div><br></div><div><br></div><div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">rerouting</span></span></span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4334676352533</longitude>
+			<latitude>37.76598653812732</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>5380.229817810951</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.4235626766533,37.77170516470141,0 -122.4351386121373,37.76261959074861,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0DA312417443EF5D34C7">
+		<name>SF_16581</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>public event<br></div><div><br></div><div><br></div><div>delays</div>]]></description>
+		<LookAt>
+			<longitude>-122.3952586560073</longitude>
+			<latitude>37.85122087236688</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>47560.12831902807</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-122.3772627929557,37.83351461418854,0 -122.3805240273174,37.82636958497371,0 -122.374215113251,37.80942100646391,0 -122.3628138515555,37.80521652511432,0 -122.3617226945623,37.82885775298153,0 -122.3772627929557,37.83351461418854,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0372DC0EC343EF5F3961">
+		<name>1185057372</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>parade, public event<br></div><div><br></div><div><br></div><div>no service</div>]]></description>
+		<LookAt>
+			<longitude>-122.4293007024104</longitude>
+			<latitude>37.83008016104149</latitude>
+			<altitude>-1.414648398423424e-09</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>31474.45334785917</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-122.4221008566407,37.80928857308543,0 -122.42353012099,37.79052178742145,0 -122.406709837091,37.78348266918753,0 -122.3925654407084,37.79529692360897,0 -122.411407638589,37.80887391401222,0 -122.4221008566407,37.80928857308543,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0CA78B3BE443EF635FA6">
+		<name>SF_14769</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>public&nbsp; event<br></div><div><br></div><div><br></div><div>rerouting<br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4020662547591</longitude>
+			<latitude>37.73440904116167</latitude>
+			<altitude>0.0003167963623429415</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>10583.3775689029</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-122.395146895427,37.72572029475964,0 -122.3963283370375,37.71971863010091,0 -122.3895591523326,37.7150102642365,0 -122.3834772501719,37.71834046913884,0 -122.395146895427,37.72572029475964,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0766D7C90343EF70403E">
+		<name>SF_14505</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">Tree branch on overhead wire</span></span></span><br></div><div><br></div><div><br></div><div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">switchback</span></span></span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4290381402056</longitude>
+			<latitude>37.76419180065967</latitude>
+			<altitude>14.94992334957711</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>380.6398052841007</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F6854B01743EEED5B10</styleUrl>
+		<Point>
+			<coordinates>-122.4287534553769,37.76450095235341,0.0002055851931492825</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06A488C87E43EF71A75F">
+		<name>SF_14328</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">downed tree, environmental</span></span></span><br></div><div><br></div><div><br></div><div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">rerouting</span></span></span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4385913364723</longitude>
+			<latitude>37.77885991482236</latitude>
+			<altitude>0.000649221760191665</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1104.008484328502</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F6854B01743EEED5B10</styleUrl>
+		<Point>
+			<coordinates>-122.4383822206551,37.77777895985172,4.077724008455519e-05</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A44BB6D8F43EF7338DC">
+		<name>SF_14317</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">downed tree, environemental</span></span></span><br></div><div><br></div><div><br></div><div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">rerouting</span></span></span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4385913364723</longitude>
+			<latitude>37.77885991482236</latitude>
+			<altitude>0.000649221760191665</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1104.008484328502</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F6854B01743EEED5B10</styleUrl>
+		<Point>
+			<coordinates>-122.4383905853306,37.77775912577267,1.976546742277208e-05</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AAFA7E6A943EF74A156">
+		<name>1202358701</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>Flooding<br></div><div><br></div><div><br></div><div>delay</div>]]></description>
+		<LookAt>
+			<longitude>-122.4750557628028</longitude>
+			<latitude>37.72167822290221</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>840.371958928475</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F6854B01743EEED5B10</styleUrl>
+		<Point>
+			<coordinates>-122.4752148205594,37.72149453472267,0.0003087668180334902</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B3B98ADE543EF789B68">
+		<name>SF_14816</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">Elevator Out of Service</span></span></span><br></div><div><br></div><div><br></div><div><br></div><div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">Unknown</span></span></span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4140507758295</longitude>
+			<latitude>37.77959600381377</latitude>
+			<altitude>-7.073241992117119e-10</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>766.7194708887181</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F6854B01743EEED5B10</styleUrl>
+		<Point>
+			<coordinates>-122.414132105666,37.77974522705469,-1.414648398423424e-09</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0373C1C11F43EF79F01C">
+		<name>SF_16431</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div>elevator out of service<br></div><div><br></div><div><br></div><div>unknown</div>]]></description>
+		<LookAt>
+			<longitude>-122.4140507758295</longitude>
+			<latitude>37.77959600381377</latitude>
+			<altitude>-7.073241992117119e-10</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>766.7194708887181</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F6854B01743EEED5B10</styleUrl>
+		<Point>
+			<coordinates>-122.4140565851056,37.7797452270776,-7.073241992117119e-10</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EF100955F43EF7C4D5C">
+		<name>1087205789</name>
+		<visibility>0</visibility>
+		<description><![CDATA[<div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">train door issue</span></span></span><br></div><div><br></div><div><br></div><div><span style="color: rgb(32, 32, 32); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span class="font" style="font-family:Consolas, &quot;Courier New&quot;, monospace"><span class="size" style="font-size:14px">delays</span></span></span><br></div>]]></description>
+		<LookAt>
+			<longitude>-122.4028717604507</longitude>
+			<latitude>37.80349520024377</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>8948.59561900715</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01C84BC0C543EEC268E9</styleUrl>
+		<LineString>
+			<coordinates>
+				-122.3979837229861,37.7998359027096,0 -122.3937951270593,37.79495632214676,0 -122.3990410658452,37.79103772530486,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+</Document>
+</kml>

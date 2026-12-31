@@ -1,0 +1,28 @@
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.temp/
+.env
+build/
+dist/
+
+# Local-only scripts, notebooks, visualizations, evaluation, and bulk assets
+# (Repo tracks only alerts_geocoder/, tests/, and data/)
+/geocode_main.py
+/visualize_alert.py
+/upload_human_geotag.py
+/ini.bat
+/METHODOLOGY.md
+/Human_GeoTag.kml
+/post_incident_summaries/
+/evaluation/
+/report/
+/reports/
+/tests/test_lifecycle_fetch.py
+*.ipynb
+*.png
+*.gpkg
+*.zip

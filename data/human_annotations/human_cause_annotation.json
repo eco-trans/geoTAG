@@ -1,0 +1,1989 @@
+[
+  {
+    "_id": "6b31b7e0608c6697fde6b7fa",
+    "id__muk": "1087205789",
+    "cause": "train door issue",
+    "effect": "delays",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.3979837229861,
+          37.7998359027096
+        ],
+        [
+          -122.3937951270593,
+          37.79495632214676
+        ],
+        [
+          -122.3990410658452,
+          37.79103772530486
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0f6",
+    "id__muk": "1172256328",
+    "cause": "tree on the overhead wire",
+    "effect": "delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4102092739574,
+        37.80033422909398
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0de",
+    "id__muk": "1173858749",
+    "cause": "Obstruction on track",
+    "effect": "delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4527763121054,
+        37.76546096118135
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0f7",
+    "id__muk": "1173860974",
+    "cause": "Turntable Issue",
+    "effect": "delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4073911196794,
+        37.78461807499572
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7e7",
+    "id__muk": "1173889209",
+    "cause": "Tunable inspection, Infrastructure Work & Closures point",
+    "effect": "switch back",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4077125121065,
+        37.78476522690272
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0e8",
+    "id__muk": "1175671545",
+    "cause": "Fire Department activity",
+    "effect": "blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.43361,
+        37.72646
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0d8",
+    "id__muk": "1177215008",
+    "cause": "Collision",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4705704205777,
+        37.76194922623856
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93a0",
+    "id__muk": "1177229831",
+    "cause": "Stalled streetcar",
+    "effect": "Delay",
+    "location": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -122.3949513918932,
+            37.79445779356292
+          ],
+          [
+            -122.3931799957015,
+            37.7930695047958
+          ],
+          [
+            -122.3924128459583,
+            37.79364970251672
+          ],
+          [
+            -122.3943105318932,
+            37.79519684219503
+          ],
+          [
+            -122.3949513918932,
+            37.79445779356292
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0f0",
+    "id__muk": "1177956489",
+    "cause": "Vehicle on track",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.426916158034,
+        37.74612369890643
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0db",
+    "id__muk": "1181632829",
+    "cause": "Vehicle on tracks",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4567922234357,
+        37.76494758843328
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7f2",
+    "id__muk": "1185057372",
+    "cause": "parade, public event",
+    "effect": "no service",
+    "location": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -122.4221008566407,
+            37.80928857308543
+          ],
+          [
+            -122.42353012099,
+            37.79052178742145
+          ],
+          [
+            -122.406709837091,
+            37.78348266918753
+          ],
+          [
+            -122.3925654407084,
+            37.79529692360897
+          ],
+          [
+            -122.411407638589,
+            37.80887391401222
+          ],
+          [
+            -122.4221008566407,
+            37.80928857308543
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc9397",
+    "id__muk": "1186743868",
+    "cause": "Car on tracks",
+    "effect": "Route is Blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4008485,
+        37.797465
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0f3",
+    "id__muk": "1187693617",
+    "cause": "Disabled Train",
+    "effect": "delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4242675566521,
+        37.74225728610079
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0ea",
+    "id__muk": "1187916240",
+    "cause": "emergency vehicle",
+    "effect": "blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4567833725621,
+        37.76494402978508
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0ec",
+    "id__muk": "1188390082",
+    "cause": "Medical Emergency",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.3909977153462,
+        37.73404257660289
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0ed",
+    "id__muk": "1191799981",
+    "cause": "Passenger fell on track",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.3898884676128,
+        37.73720342227125
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc9399",
+    "id__muk": "1195229739",
+    "cause": "Collision",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4310154131605,
+        37.76601516225032
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93a1",
+    "id__muk": "1195701989",
+    "cause": "mechanical problems",
+    "effect": "Switch back or short-turning, delays",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4289878867774,
+        37.76751229489615
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc9398",
+    "id__muk": "1201359567",
+    "cause": "Car on tracks",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4746730613554,
+        37.7431216376603
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7da",
+    "id__muk": "1202038063",
+    "cause": "Transit Operations, Staffing & Demand",
+    "effect": "higher wait times",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4046349416251,
+          37.71001215170608
+        ],
+        [
+          -122.394283226511,
+          37.72586906678546
+        ],
+        [
+          -122.3916853108483,
+          37.73241473224802
+        ],
+        [
+          -122.3874176727547,
+          37.7494122219296
+        ],
+        [
+          -122.3888411982213,
+          37.76508985896278
+        ],
+        [
+          -122.3936364039832,
+          37.77656717522265
+        ],
+        [
+          -122.401832925365,
+          37.78292664880081
+        ],
+        [
+          -122.4078757174821,
+          37.79445224988856
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93a3",
+    "id__muk": "1202354837",
+    "cause": "Flooding",
+    "effect": "closed stop",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4192513608014,
+        37.77521519594659
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7f7",
+    "id__muk": "1202358701",
+    "cause": "Flooding",
+    "effect": "delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4752148205594,
+        37.72149453472267
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93a4",
+    "id__muk": "1202384318",
+    "cause": "Flooding",
+    "effect": "Service paused",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4289878867774,
+        37.76751229489615
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93a2",
+    "id__muk": "1202468996",
+    "cause": "Flooding",
+    "effect": "service paused",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4289878867774,
+        37.76751229489615
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0df",
+    "id__muk": "1203027877",
+    "cause": "Collision",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4014176262061,
+        37.78930475899606
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0f2",
+    "id__muk": "1208434581",
+    "cause": "Signal Issue",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.3874542573279,
+        37.74904139902013
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7ea",
+    "id__muk": "SF_13461",
+    "cause": "repaving, Infrastructure Work & Closures point,",
+    "effect": "Unknown",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4772729656232,
+          37.76550534633196
+        ],
+        [
+          -122.4763075530172,
+          37.7539441880098
+        ],
+        [
+          -122.4755801902159,
+          37.74319468957491
+        ],
+        [
+          -122.4750025947757,
+          37.73375327665467
+        ],
+        [
+          -122.4748206221838,
+          37.73131661797005
+        ],
+        [
+          -122.4746428757496,
+          37.72886416219536
+        ],
+        [
+          -122.4751275256012,
+          37.72046058488626
+        ],
+        [
+          -122.4750949281736,
+          37.72010560691963
+        ],
+        [
+          -122.4726683680417,
+          37.7174439868996
+        ],
+        [
+          -122.4724317055514,
+          37.71689733135308
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7ec",
+    "id__muk": "SF_13567",
+    "cause": "construction, Infrastructure Work & Closures point",
+    "effect": "rerouting",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4227321768042,
+          37.7954655869177
+        ],
+        [
+          -122.4213783332788,
+          37.79523657604011
+        ],
+        [
+          -122.4115156865678,
+          37.79699510964715
+        ],
+        [
+          -122.4084215198244,
+          37.79783580233206
+        ],
+        [
+          -122.4018461913278,
+          37.7976067670223
+        ],
+        [
+          -122.3918875697011,
+          37.7899657045585
+        ],
+        [
+          -122.414218901248,
+          37.77178028414202
+        ],
+        [
+          -122.4152827412216,
+          37.76571452581385
+        ],
+        [
+          -122.4141033260261,
+          37.74855969237133
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7e9",
+    "id__muk": "SF_13568",
+    "cause": "construction, Infrastructure Work & Closures point",
+    "effect": "rerouting",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.3917055717571,
+          37.78995900148215
+        ],
+        [
+          -122.4048037500818,
+          37.77888448366027
+        ],
+        [
+          -122.4140416123735,
+          37.77222290064684
+        ],
+        [
+          -122.4153598340693,
+          37.76540150071845
+        ],
+        [
+          -122.4138339650686,
+          37.7487087786748
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7f0",
+    "id__muk": "SF_13578",
+    "cause": "demonstration march, public event",
+    "effect": "rerouting",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4235626766533,
+          37.77170516470141
+        ],
+        [
+          -122.4351386121373,
+          37.76261959074861
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7ee",
+    "id__muk": "SF_13627",
+    "cause": "public event",
+    "effect": "rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4222743999965,
+        37.71133314235134
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7f6",
+    "id__muk": "SF_14317",
+    "cause": "downed tree, environemental",
+    "effect": "rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4383905853306,
+        37.77775912577267
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7f5",
+    "id__muk": "SF_14328",
+    "cause": "downed tree, environmental",
+    "effect": "rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4383822206551,
+        37.77777895985172
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7dd",
+    "id__muk": "SF_14340",
+    "cause": "Transit Operations, Staffing & Demand line",
+    "effect": "longer wait times",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4198098035484,
+          37.74814958407487
+        ],
+        [
+          -122.4223399194673,
+          37.7424892989341
+        ],
+        [
+          -122.4303049360444,
+          37.73555216658138
+        ],
+        [
+          -122.4338028480463,
+          37.73448798947607
+        ],
+        [
+          -122.4465035459014,
+          37.73401816062827
+        ],
+        [
+          -122.4454811228118,
+          37.7346567724457
+        ],
+        [
+          -122.4456430526518,
+          37.73678479180319
+        ],
+        [
+          -122.4460203204053,
+          37.73895531775593
+        ],
+        [
+          -122.4491965236385,
+          37.74112533118928
+        ],
+        [
+          -122.4514583884276,
+          37.7445297745008
+        ],
+        [
+          -122.4523202637111,
+          37.74614694185417
+        ],
+        [
+          -122.4590504476662,
+          37.7480607857722
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7de",
+    "id__muk": "SF_14398",
+    "cause": "Transit Operations, Staffing & Demand line",
+    "effect": "stop skipped",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4466361898287,
+          37.77027297625385
+        ],
+        [
+          -122.4482735828338,
+          37.76988461511073
+        ],
+        [
+          -122.4507296752231,
+          37.76956091083826
+        ],
+        [
+          -122.4503200288734,
+          37.76690750113305
+        ],
+        [
+          -122.446704862394,
+          37.76190934288906
+        ],
+        [
+          -122.4396203836451,
+          37.76225309124144
+        ],
+        [
+          -122.4401486552892,
+          37.76181095518078
+        ],
+        [
+          -122.4428519439749,
+          37.76166366386897
+        ],
+        [
+          -122.4444366394099,
+          37.76048460446331
+        ],
+        [
+          -122.4460212751802,
+          37.75901075461546
+        ],
+        [
+          -122.4440949219418,
+          37.75756144121821
+        ],
+        [
+          -122.4433181999811,
+          37.75648058719904
+        ],
+        [
+          -122.4428521902316,
+          37.7553997300361
+        ],
+        [
+          -122.4430386531162,
+          37.75395040743604
+        ],
+        [
+          -122.4435979350695,
+          37.75225542598852
+        ],
+        [
+          -122.4439086437211,
+          37.75097802305167
+        ],
+        [
+          -122.4458037915773,
+          37.75053586073132
+        ],
+        [
+          -122.4591643696399,
+          37.74793920778968
+        ],
+        [
+          -122.4522865246412,
+          37.74574682351322
+        ],
+        [
+          -122.4499015134552,
+          37.74131721062733
+        ],
+        [
+          -122.445908398929,
+          37.73886106326771
+        ],
+        [
+          -122.4453934089098,
+          37.73479557456989
+        ],
+        [
+          -122.4485958161482,
+          37.73418239221714
+        ],
+        [
+          -122.4335610298263,
+          37.73450130684989
+        ],
+        [
+          -122.4301221777406,
+          37.73535388978436
+        ],
+        [
+          -122.4257529343532,
+          37.7418779778437
+        ],
+        [
+          -122.4219515496796,
+          37.74269376142023
+        ],
+        [
+          -122.419877775313,
+          37.74816619455056
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7f4",
+    "id__muk": "SF_14505",
+    "cause": "Tree branch on overhead wire",
+    "effect": "switchback",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4287534553769,
+        37.76450095235341
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7f3",
+    "id__muk": "SF_14769",
+    "cause": "public event",
+    "effect": "rerouting",
+    "location": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -122.395146895427,
+            37.72572029475964
+          ],
+          [
+            -122.3963283370375,
+            37.71971863010091
+          ],
+          [
+            -122.3895591523326,
+            37.7150102642365
+          ],
+          [
+            -122.3834772501719,
+            37.71834046913884
+          ],
+          [
+            -122.395146895427,
+            37.72572029475964
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7f8",
+    "id__muk": "SF_14816",
+    "cause": "Elevator Out of Service",
+    "effect": "Unknown",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.414132105666,
+        37.77974522705469
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7ed",
+    "id__muk": "SF_15062",
+    "cause": "Pacific Gas and Electric (PG&E) inspection, Infrastructure Work & Closures point",
+    "effect": "stop moved",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4856006562268,
+        37.76132948106125
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7ef",
+    "id__muk": "SF_15085",
+    "cause": "public event, protest",
+    "effect": "blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.435028410641,
+        37.76090675336454
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b105",
+    "id__muk": "SF_15519",
+    "cause": "unknown",
+    "effect": "stop closed",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4011846970861,
+        37.78204077248508
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0eb",
+    "id__muk": "SF_15744",
+    "cause": "Police Department Activity",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4058576246755,
+        37.7857513977061
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0f8",
+    "id__muk": "SF_15749",
+    "cause": "demonstration march",
+    "effect": "rerouting, skipped stop",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4063284999505,
+        37.79428457358915
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0ee",
+    "id__muk": "SF_15750",
+    "cause": "Medical Emergency",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.3933493033252,
+        37.77581219896808
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b101",
+    "id__muk": "SF_15758",
+    "cause": "Unknown",
+    "effect": "stop closed",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4076788666972,
+        37.76709009283308
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7eb",
+    "id__muk": "SF_15768",
+    "cause": "cleaning, Infrastructure Work & Closures point",
+    "effect": "extended wait times",
+    "location": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -122.3797633883854,
+            37.82638223759069
+          ],
+          [
+            -122.3731807864807,
+            37.81599063727226
+          ],
+          [
+            -122.3703133882896,
+            37.81596460824016
+          ],
+          [
+            -122.3657597031142,
+            37.81743118376102
+          ],
+          [
+            -122.3617459579396,
+            37.82046979819261
+          ],
+          [
+            -122.3647840214025,
+            37.82771790667462
+          ],
+          [
+            -122.3727144564369,
+            37.83309947172198
+          ],
+          [
+            -122.3777746264299,
+            37.83069988027826
+          ],
+          [
+            -122.3797633883854,
+            37.82638223759069
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93aa",
+    "id__muk": "SF_15779",
+    "cause": "Unknown",
+    "effect": "Reroute or Stop closed",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4364532121131,
+        37.72377089229831
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b100",
+    "id__muk": "SF_15780",
+    "cause": "Unknown",
+    "effect": "stop closed, rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4354578963826,
+        37.7238912177455
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0dd",
+    "id__muk": "SF_15794",
+    "cause": "Vehicle on Track",
+    "effect": "Blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4329797831232,
+        37.76263396081313
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0f4",
+    "id__muk": "SF_15801",
+    "cause": "Tree on overhead",
+    "effect": "delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4102141205599,
+        37.80034736664241
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7e3",
+    "id__muk": "SF_15827",
+    "cause": "only one bus, Transit Operations, Staffing & Demand line",
+    "effect": "longer wait times",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4162064458052,
+          37.7525547627705
+        ],
+        [
+          -122.4138827422397,
+          37.75093554631965
+        ],
+        [
+          -122.4095508939139,
+          37.74311959210858
+        ],
+        [
+          -122.4093934081691,
+          37.7421542703589
+        ],
+        [
+          -122.411204809685,
+          37.74153151219352
+        ],
+        [
+          -122.4147880013316,
+          37.7348986179563
+        ],
+        [
+          -122.4152210836114,
+          37.73337266928917
+        ],
+        [
+          -122.4167173018897,
+          37.73287432858961
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0fa",
+    "id__muk": "SF_15853",
+    "cause": "unknown",
+    "effect": "Stop Temp Closed",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4934742462204,
+        37.78164613656839
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7d9",
+    "id__muk": "SF_15876",
+    "cause": null,
+    "effect": null,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4080759705063,
+        37.78644798715759
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7e5",
+    "id__muk": "SF_15918",
+    "cause": "work on overhead wire, Infrastructure Work & Closures point",
+    "effect": "rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4371610562756,
+        37.7968906287191
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0fd",
+    "id__muk": "SF_15932",
+    "cause": "Unknown",
+    "effect": "Stop temporarily closed",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4009782110158,
+        37.73526376484565
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0da",
+    "id__muk": "SF_15936",
+    "cause": "Collision",
+    "effect": "rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4259919112048,
+        37.79177839264907
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93a6",
+    "id__muk": "SF_15977",
+    "cause": "Unknown",
+    "effect": "switch back or short turning",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4100024117895,
+        37.79466988977077
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc939c",
+    "id__muk": "SF_15979",
+    "cause": "SF Fire Department (SFFD)",
+    "effect": "rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4079307307744,
+        37.79407669632806
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0e5",
+    "id__muk": "SF_16004",
+    "cause": "Fire department activity",
+    "effect": "blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4280494999714,
+        37.80187120375588
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0e3",
+    "id__muk": "SF_16033",
+    "cause": "Police activity",
+    "effect": "delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4172921648783,
+        37.8070765096168
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7e4",
+    "id__muk": "SF_16038",
+    "cause": "Construction, Infrastructure Work & Closures point",
+    "effect": "rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.412859372862,
+        37.79346481907134
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7e6",
+    "id__muk": "SF_16039",
+    "cause": "construction, Infrastructure Work & Closures point",
+    "effect": "rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4128258420064,
+        37.79343319456921
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0e6",
+    "id__muk": "SF_16052",
+    "cause": "medical issue",
+    "effect": "delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.3915522339105,
+        37.73240720539569
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0ef",
+    "id__muk": "SF_16102",
+    "cause": "Fire Department Activity",
+    "effect": "rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4087400359061,
+        37.78100013075968
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0e4",
+    "id__muk": "SF_16103",
+    "cause": "Police activity",
+    "effect": "rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4142784283095,
+        37.78374660501158
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7df",
+    "id__muk": "SF_16151",
+    "cause": "only one bus, Transit Operations, Staffing & Demand line",
+    "effect": "longer wait times",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4160355319489,
+          37.75254622489258
+        ],
+        [
+          -122.4137304453414,
+          37.75090017626199
+        ],
+        [
+          -122.4094743329687,
+          37.74299972812534
+        ],
+        [
+          -122.4093798432396,
+          37.74210306366724
+        ],
+        [
+          -122.4098050580398,
+          37.74184153679769
+        ],
+        [
+          -122.4113169241586,
+          37.74156131709169
+        ],
+        [
+          -122.41499043998,
+          37.73499830365603
+        ],
+        [
+          -122.4150675989904,
+          37.73340841217983
+        ],
+        [
+          -122.4167685159423,
+          37.73267445097211
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0fc",
+    "id__muk": "SF_16203",
+    "cause": "unknown",
+    "effect": "stop closed",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4184871556504,
+        37.75226640426141
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b103",
+    "id__muk": "SF_16206",
+    "cause": "Unknown",
+    "effect": "stop closed",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.402518536576,
+        37.71209310349946
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7e0",
+    "id__muk": "SF_16254",
+    "cause": "only one bus, Transit Operations, Staffing & Demand line",
+    "effect": "extended wait times",
+    "location": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -122.4084104335821,
+            37.79886486760345
+          ],
+          [
+            -122.4027960132836,
+            37.80282783531963
+          ],
+          [
+            -122.4093792486724,
+            37.80915556701241
+          ],
+          [
+            -122.4164475105458,
+            37.80829974576196
+          ],
+          [
+            -122.4084104335821,
+            37.79886486760345
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc939d",
+    "id__muk": "SF_16269",
+    "cause": "SF Police Department (SFPD)",
+    "effect": "delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.3976109999512,
+        37.71888889694389
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7e2",
+    "id__muk": "SF_16277",
+    "cause": "only one bus, Transit Operations, Staffing & Demand line",
+    "effect": "longer wait times",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4167867440652,
+          37.73285306152926
+        ],
+        [
+          -122.4152390073778,
+          37.73329822318674
+        ],
+        [
+          -122.4149174280107,
+          37.73476074917554
+        ],
+        [
+          -122.4114029357501,
+          37.74162955078514
+        ],
+        [
+          -122.4106494881251,
+          37.74156276232005
+        ],
+        [
+          -122.4097903595755,
+          37.74183956211724
+        ],
+        [
+          -122.4093660981453,
+          37.74203247755387
+        ],
+        [
+          -122.4095039982738,
+          37.74298025691334
+        ],
+        [
+          -122.4137343917138,
+          37.75084419963858
+        ],
+        [
+          -122.4161613237037,
+          37.75257076802716
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0fe",
+    "id__muk": "SF_16290",
+    "cause": "unknown",
+    "effect": "stop closed",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4026633054277,
+        37.71237451526755
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b102",
+    "id__muk": "SF_16297",
+    "cause": "Unknown",
+    "effect": "stop closed",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4113422339942,
+        37.78602555716027
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b104",
+    "id__muk": "SF_16416",
+    "cause": "unknown",
+    "effect": "stop closed",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4079400147694,
+        37.79407016842661
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7f9",
+    "id__muk": "SF_16431",
+    "cause": "elevator out of service",
+    "effect": "unknown",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4140565851056,
+        37.7797452270776
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0e0",
+    "id__muk": "SF_16572",
+    "cause": "Collision",
+    "effect": "Switchback, shortturning",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.484949037762,
+        37.73712756663415
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc939f",
+    "id__muk": "SF_16578",
+    "cause": "Signal Issue",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4447513283213,
+        37.72302358894452
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7f1",
+    "id__muk": "SF_16581",
+    "cause": "public event",
+    "effect": "delays",
+    "location": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -122.3772627929557,
+            37.83351461418854
+          ],
+          [
+            -122.3805240273174,
+            37.82636958497371
+          ],
+          [
+            -122.374215113251,
+            37.80942100646391
+          ],
+          [
+            -122.3628138515555,
+            37.80521652511432
+          ],
+          [
+            -122.3617226945623,
+            37.82885775298153
+          ],
+          [
+            -122.3772627929557,
+            37.83351461418854
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0f9",
+    "id__muk": "SF_16582",
+    "cause": "Public event",
+    "effect": "rerouting, skipped stop",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4255606221115,
+        37.77275758931648
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0e2",
+    "id__muk": "SF_16615",
+    "cause": "Vehicle on tracks",
+    "effect": "blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4226378958233,
+        37.7724853302395
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0e1",
+    "id__muk": "SF_16621",
+    "cause": "vehicle on track",
+    "effect": "blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4196367486018,
+        37.80200232474667
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc939a",
+    "id__muk": "SF_16622",
+    "cause": "Unknown",
+    "effect": "Route Blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.411574585904,
+        37.79541954786934
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc939e",
+    "id__muk": "SF_16637",
+    "cause": "SF Fire Department (SFFD)",
+    "effect": "reroute",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.397701841414,
+        37.7335651612528
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93a7",
+    "id__muk": "SF_16679",
+    "cause": "An Event",
+    "effect": "reroute",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.3965414078119,
+        37.75231416763645
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0ff",
+    "id__muk": "SF_16683",
+    "cause": "unknown",
+    "effect": "closed stop",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.413187828603,
+        37.77747358014453
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7dc",
+    "id__muk": "SF_16687",
+    "cause": "Transit Operations, Staffing & Demand line",
+    "effect": "extended wait times",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4136306639127,
+          37.75089193037474
+        ],
+        [
+          -122.4095280828087,
+          37.74313989117604
+        ],
+        [
+          -122.4093779565299,
+          37.74211152110446
+        ],
+        [
+          -122.4112285646316,
+          37.74139944227787
+        ],
+        [
+          -122.4149291240767,
+          37.73467479604877
+        ],
+        [
+          -122.4151790520583,
+          37.7332902897699
+        ],
+        [
+          -122.4166294430193,
+          37.7329340808881
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7db",
+    "id__muk": "SF_16735",
+    "cause": "Transit Operations, Staffing & Demand line",
+    "effect": "delays",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4173385399338,
+          37.80717808754157
+        ],
+        [
+          -122.3937116416342,
+          37.79560833099842
+        ],
+        [
+          -122.3967379016918,
+          37.79314001218958
+        ],
+        [
+          -122.4165507236789,
+          37.77740190644475
+        ],
+        [
+          -122.4315781618425,
+          37.76559383425185
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0f5",
+    "id__muk": "SF_16801",
+    "cause": "Flooding",
+    "effect": "Stop Closed",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4193179174466,
+        37.77512657192957
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0d9",
+    "id__muk": "SF_16830",
+    "cause": "Stalled Vehicle",
+    "effect": "delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4192888692672,
+        37.77518606949666
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93a8",
+    "id__muk": "SF_16846",
+    "cause": "An Event",
+    "effect": "rerouting",
+    "location": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -122.5095796365346,
+            37.7803820236064
+          ],
+          [
+            -122.5095640709142,
+            37.7783951272102
+          ],
+          [
+            -122.5052424473365,
+            37.77854228659207
+          ],
+          [
+            -122.5052734066791,
+            37.78057211613311
+          ],
+          [
+            -122.5095796365346,
+            37.7803820236064
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc939b",
+    "id__muk": "SF_16861",
+    "cause": "Medical Emergency",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4080943905632,
+        37.78400862399909
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93ab",
+    "id__muk": "SF_16965",
+    "cause": "Unknown",
+    "effect": "Reroute or Stop closed",
+    "location": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -122.4204025962455,
+            37.78358816005144
+          ],
+          [
+            -122.4202551644738,
+            37.78278243236492
+          ],
+          [
+            -122.415624625082,
+            37.78038468981605
+          ],
+          [
+            -122.4147034422914,
+            37.78048174617044
+          ],
+          [
+            -122.4153297334648,
+            37.78412209494969
+          ],
+          [
+            -122.4204025962455,
+            37.78358816005144
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0dc",
+    "id__muk": "SF_16981",
+    "cause": "Collison",
+    "effect": "Blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4788339372502,
+        37.77286095124882
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93a5",
+    "id__muk": "SF_16995",
+    "cause": "Unknown",
+    "effect": "switch back or short turning",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.494381745635,
+        37.74219151497868
+      ]
+    }
+  },
+  {
+    "_id": "6b235b94214d79b2a2bc93a9",
+    "id__muk": "SF_16996",
+    "cause": "Unknown",
+    "effect": "One of many entrances to a station is blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4192523094695,
+        37.77521685158018
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7e8",
+    "id__muk": "SF_17037",
+    "cause": "Cabe inspection, Infrastructure Work & Closures point",
+    "effect": "no service",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4219938820349,
+          37.79054823930797
+        ],
+        [
+          -122.4093181358928,
+          37.79207170710772
+        ],
+        [
+          -122.4043514669694,
+          37.79274516519689
+        ],
+        [
+          -122.3960113722943,
+          37.79374025795671
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0fb",
+    "id__muk": "SF_17040",
+    "cause": "unknown",
+    "effect": "stop closed, rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4345823888762,
+        37.7924671134412
+      ]
+    }
+  },
+  {
+    "_id": "6b31b7e0608c6697fde6b7e1",
+    "id__muk": "SF_17043",
+    "cause": "only one bus, Transit Operations, Staffing & Demand line",
+    "effect": "longer wait times",
+    "location": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -122.4377282016527,
+          37.75441677871908
+        ],
+        [
+          -122.4377859475021,
+          37.75587667093259
+        ],
+        [
+          -122.4379047977957,
+          37.75598413610786
+        ],
+        [
+          -122.4378848880856,
+          37.75744909266759
+        ],
+        [
+          -122.4378450411254,
+          37.75756985972191
+        ],
+        [
+          -122.438042828118,
+          37.75911083965809
+        ],
+        [
+          -122.4381818693739,
+          37.76070408462349
+        ],
+        [
+          -122.4382514002885,
+          37.76163806665433
+        ],
+        [
+          -122.4352965786425,
+          37.76230025893902
+        ]
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0e7",
+    "id__muk": "SF_17044",
+    "cause": "Fire Department Activity",
+    "effect": "blocked",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4241277928283,
+        37.76483257110752
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0f1",
+    "id__muk": "SF_17083",
+    "cause": "Overhead Issue",
+    "effect": "Delay",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.4080943905632,
+        37.78400862399909
+      ]
+    }
+  },
+  {
+    "_id": "6b2dc489608c6697fde6b0e9",
+    "id__muk": "SF_17108",
+    "cause": "Fire department activity",
+    "effect": "rerouting",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -122.3956535124671,
+        37.79382337328482
+      ]
+    }
+  }
+]

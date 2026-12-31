@@ -1,117 +1,181 @@
-# Alerts Geocoder (`alerts_geocoder`)
+# geoTAG (`alerts_geocoder`)
 
-An open-weight GenAI tool powered by `google/gemma-4-12b-qat` (running locally via LM Studio at `http://127.0.0.1:1234/v1`) that grounds GTFS-RT disruption alert streams to discrete GTFS schedule **stop IDs**, captures directionality, extracts disruption causes/effects, and tracks temporal evolution.
-
----
-
-## Key Features
-
-- **Decoupled Input**: Accepts `alerts: list[dict]` (a stream of raw snapshots sharing a common `id__muk`) and `city: str`.
-- **Topological Stop-Grounding**: Uses GTFS `trips` $\rightarrow$ `stop_times` $\rightarrow$ `stops` to find ordered stop sequences and ground disruptions to exact `stop_id` integers.
-- **Role-Separated Stop Disentanglement**:
-  - `impacted_stop_ids`: Stops directly closed, relocated, delayed, or missed.
-  - `alternate_stop_ids`: Alternate boarding stops (e.g. *"Board at Hyde or Polk"*).
-  - `turnback_stop_ids`: Stations where trains or buses reverse early.
-- **Directional Awareness**: Identifies whether disruptions affect `direction: "0"`, `"1"`, or `"both"`.
-- **Multi-Route Awareness**: Scans description text for secondary routes mentioned in text (e.g. cross-lines, rapid variants).
-- **Honest Fallback**: When spatial information is insufficient (e.g., vague systemwide weather warnings), the tool sets `status: "UNRESOLVED"` and `impacted_stop_ids: []` rather than hallucinating stops.
-- **Temporal Lifecycle Tracking**: Records `actual_first_seen`, `actual_last_seen`, `actual_duration_seconds`, and agency estimated active windows.
-- **100% JSONifiable Dictionary Output**: Pure Python dictionary output (no custom classes or shapely geometry objects), directly convertible to JSON and Pandas DataFrames.
+`alerts_geocoder` is a Python library for **GTFS-RT service alert geocoding, structured cause/effect classification, and temporal lifecycle extraction**. Given a chronological list of raw alert snapshots for a single incident (`id__muk`) and a read-only GTFS schedule database, it resolves cause locations, impacted GTFS stop IDs, route/direction scope, and bounded-slack durations into JSON-serializable dictionaries and Pandas DataFrames.
 
 ---
 
-## Quickstart
+## Key Capabilities
 
-### Installation
+- **Decoupled Stream API**: Accepts `alerts: list[dict]` (snapshots sharing an `id__muk`) and `city: str`.
+- **Cause & Effect Separation**:
+  - `cause`: Structured 3-level cause taxonomy (`cause`, `category`, `subcategory`) paired with a GeoJSON `geometry` (`Point`, `LineString`, or `Polygon`) representing the disruption origin.
+  - `effect`: Structured 3-level effect taxonomy (`effect`, `category`, `subcategory`) paired with ordered GTFS `impacted_stop_ids`.
+- **GTFS Schedule Grounding**: Resolves stops, ordered trip sequences, and shapes from GTFS schedules via read-only MongoDB lookups (`ScheduleResolver`), with optional Nominatim/OSM fallback.
+- **OpenAI-Compatible LLM Integration**: Works with local inference servers (LM Studio, llama.cpp, vLLM) or hosted OpenAI-compatible endpoints, with configurable `reasoning_effort`, token accounting (`prompt_tokens`, `completion_tokens`, `reasoning_tokens`), and request latency (`llm_time_seconds`).
+- **Bounded-Slack Timeline Extraction**: Computes `start_time`, `end_time`, `duration_seconds`, `is_open_ended`, and stage-by-stage `evolution` history while filtering local-midnight (`00:00:00`) placeholders and unreached TTL windows.
+- **Zero-Dependency Output Format**: Pure Python dictionaries convertible via `to_json()` and `to_dataframe()`.
+
+---
+
+## Repository Structure
+
+```text
+├── alerts_geocoder/                 # Core geocoding library
+│   ├── __init__.py
+│   ├── cause_effect.json            # Structured cause & effect taxonomy
+│   ├── config.py                    # City bounds, timezones, and GeocoderConfig
+│   ├── formatters.py                # to_json() and to_dataframe() helpers
+│   ├── geocoder.py                  # geocode_alert_stream() entry point
+│   ├── models.py                    # Pydantic schemas
+│   ├── schedule_resolver.py         # GTFS stop/route/shape resolution
+│   ├── taxonomy.py                  # Taxonomy lookup & normalization
+│   ├── timeline.py                  # Bounded-slack timeline & transition builder
+│   └── agent/                       # OpenAI-compatible tool-calling agent
+│       ├── llm_client.py
+│       ├── prompts.py
+│       └── tools.py
+├── data/
+│   ├── human_annotations/
+│   │   ├── Human_GeoTag.kml         # Human spatial, cause & effect annotations (101 alerts)
+│   │   └── human_cause_annotation.json
+│   ├── model_outputs/
+│   │   └── san_francisco/           # Benchmark & full-corpus JSON exports
+│   │       ├── gemma4_26b_a4b.json      (3,254 alerts)
+│   │       ├── gpt-6-luna-high.json     (101 alerts)
+│   │       ├── gpt-6-luna-medium.json   (1,183 alerts)
+│   │       ├── muse_glimmer_30b.json    (272 alerts)
+│   │       └── qwen4_35B_a3b.json       (1,183 alerts)
+│   └── post_incident_summaries/
+│       └── post_incident_summaries_2026-04_to_2026-12.csv  (520 SFMTA incident summaries)
+├── tests/                           # Unit and integration tests
+├── pyproject.toml
+└── LICENSE
+```
+
+---
+
+## Installation
 
 ```bash
-cd D:\Projects\ALERTS
 pip install -e .
 ```
 
-### Usage Example
+For running the test suite:
+
+```bash
+pip install -e ".[dev]"
+```
+
+---
+
+## Minimal Usage Examples
+
+### 1. Local OpenAI-Compatible Server (e.g., LM Studio / llama.cpp)
 
 ```python
-from pymongo import MongoClient
 from bson import ObjectId
+from pymongo import MongoClient
 from alerts_geocoder import geocode_alert_stream, to_dataframe, to_json
 
-# 1. Connect to MongoDB (strictly read-only)
-client = MongoClient("mongodb://localhost:27019/")
-schedule_db = client["san_francisco__schedule"]
+# Read-only connection to GTFS schedule collections
+schedule_db = MongoClient("mongodb://localhost:27019/")["san_francisco__schedule"]
 
-# 2. Provide alert snapshots sharing an id__muk
+# Chronological snapshots for a single alert (sharing id__muk)
 alerts = [
     {
-        "_id": ObjectId("6adbf536a07c1b20f3d4963c"),
-        "id__muk": "SF_13205",
-        "active_period_0__start": 1770105600,
-        "active_period_0__end": 1798790399,
+        "_id": ObjectId("6b0e83aa0000000000000001"),
+        "id__muk": "1186743868",
+        "active_period_0__start": 1791932460,
+        "active_period_0__end": 1792018860,
         "informed_entity_0__agency_id": "SF",
-        "informed_entity_0__route_id": "2",
-        "informed_entity_0__stop_id": "16597",
-        "header_text__translation_0__text": "2 STOP TEMP. MOVED Board at Hyde OR Polk",
-        "description_text__translation_0__text": "2 STOP TEMP. MOVED Board at Hyde OR Polk",
+        "informed_entity_0__stop_id": "15657",
+        "header_text__translation_0__text": "Outbound California Cable Car Line Blocked at Battery",
+        "description_text__translation_0__text": (
+            "SF Muni reports outbound California Cable Car line blocked at Battery, "
+            "due to a car on the tracks."
+        ),
     }
 ]
 
-# 3. Resolve the alert stream
 result = geocode_alert_stream(
     alerts=alerts,
     city="san_francisco",
     schedule_db=schedule_db,
-    schedule_id="1788019972",  # Optional: automatically discovered if omitted
     llm_url="http://127.0.0.1:1234/v1",
-    model="google/gemma-4-12b-qat"
+    model="google/gemma-4-26b-a4b-qat",
 )
 
-# 4. Result is a pure dictionary
 print(to_json(result))
-
-# 5. Convert to Pandas DataFrame
 df = to_dataframe([result])
-print(df)
+```
+
+### 2. Hosted API / Custom `reasoning_effort`
+
+```python
+result = geocode_alert_stream(
+    alerts=alerts,
+    city="san_francisco",
+    schedule_db=schedule_db,
+    llm_url="https://api.openai.com/v1",
+    model="gpt-6-luna",
+    api_key="YOUR_API_KEY",       # Or set OPENAI_API_KEY / LLM_API_KEY in environment
+    reasoning_effort="high",      # Optional: low | medium | high | xhigh
+)
 ```
 
 ---
 
-## Output Structure
+## Output Schema
 
 ```json
 {
-  "id__muk": "SF_13205",
+  "id__muk": "1186743868",
   "city": "san_francisco",
   "schedule_id": "1788019972",
   "status": "RESOLVED",
   "reason": null,
-  "primary_route_ids": ["2"],
-  "additional_route_ids": [],
-  "direction": "unknown",
-  "cause": "UNKNOWN_CAUSE",
-  "effect": "STOP_MOVED",
-  "impacted_stop_ids": [16597],
-  "alternate_stop_ids": [16594, 16603],
-  "turnback_stop_ids": [],
-  "summary": "Stop 16597 (Sutter St & Larkin St) is temporarily moved; passengers are advised to board at Hyde St (16594) or Polk St (16603).",
-  "actual_first_seen": 1792800054,
-  "actual_last_seen": 1792800054,
-  "actual_duration_seconds": 0,
-  "initial_estimated_start": 1770105600,
-  "initial_estimated_end": 1798790399,
-  "final_estimated_start": 1770105600,
-  "final_estimated_end": 1798790399,
+  "collections": ["2026-10-13"],
+  "total_snapshots": 3,
+  "agency_route_ids": [],
+  "agency_stop_ids": [15657],
+  "route_ids": ["CA"],
+  "direction": "0",
+  "summary": "Outbound California Cable Car service is blocked at California Street and Battery Street by a car on the tracks.",
+  "start_time": 1791932460,
+  "end_time": 1791932697,
+  "duration_seconds": 237,
+  "is_open_ended": false,
+  "model": "gpt-6-luna",
+  "prompt_tokens": 6946,
+  "completion_tokens": 1886,
+  "reasoning_tokens": 1667,
+  "llm_time_seconds": 14.642,
+  "cause": {
+    "cause": "AUTO_ON_TRACKS",
+    "category": "Accidents, Traffic & Physical Obstructions",
+    "subcategory": "Vehicle & Parking Blockages",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-122.399813, 37.793296]
+    }
+  },
+  "effect": {
+    "effect": "ROUTE_SEGMENT_SUSPENSION",
+    "category": "Service Suspension & Cancellation",
+    "subcategory": "Partial & Segment Suspensions",
+    "impacted_stop_ids": [13849]
+  },
   "evolution": [
     {
-      "observed_at": 1792800054,
-      "header": "2 STOP TEMP. MOVED Board at Hyde OR Polk",
-      "description": "2 STOP TEMP. MOVED Board at Hyde OR Polk",
-      "informed_entities": [
-        {
-          "agency_id": "SF",
-          "route_id": "2",
-          "stop_id": "16597"
-        }
-      ],
+      "observed_at": 1791932574,
+      "elapsed_seconds": 0,
+      "active_start": 1791932460,
+      "active_end": 1792018860,
+      "estimated_duration_seconds": 86400,
+      "elapsed_since_start_seconds": 114,
+      "is_open_ended": false,
+      "header": "Outbound California Cable Car Line Blocked at Battery",
+      "description": "SF Muni reports outbound California Cable Car line blocked at Battery, due to a car on the tracks.",
       "change_summary": "incident first announced"
     }
   ]
@@ -120,7 +184,23 @@ print(df)
 
 ---
 
+## Shared Data (`data/`)
+
+- **`data/human_annotations/`**: `Human_GeoTag.kml` and `human_cause_annotation.json` — `101` San Francisco alerts annotated with ground-truth spatial geometries (`Point` / `LineString` / `Polygon`), causes, and effects.
+- **`data/model_outputs/san_francisco/`**: JSON exports from MongoDB for five model configurations evaluated on San Francisco alerts (`gemma4_26b_a4b.json`, `gpt-6-luna-high.json`, `gpt-6-luna-medium.json`, `muse_glimmer_30b.json`, `qwen4_35B_a3b.json`).
+- **`data/post_incident_summaries/`**: `post_incident_summaries_2026-04_to_2026-12.csv` — `520` SFMTA post-incident summary records (April–December 2026) with reported start/end times, durations, routes, locations, and causes.
+
+---
+
 ## Running Tests
+
+Run unit tests (no live MongoDB or LLM required):
+
+```bash
+python -m pytest tests/ --ignore=tests/test_end_to_end.py -v
+```
+
+Run the full suite including live MongoDB + LLM end-to-end checks:
 
 ```bash
 python -m pytest tests/ -v
